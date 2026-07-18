@@ -1,0 +1,14 @@
+<svg width="800" height="520" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" rx="30" fill="#FFF8E8"/>
+  <rect x="90" y="95" width="620" height="330" rx="24" fill="#FFFDF8" stroke="#F1DDA6" stroke-width="3"/>
+  <rect x="150" y="190" width="150" height="120" rx="16" fill="#FDE68A"/>
+  <rect x="330" y="160" width="150" height="150" rx="16" fill="#FBBF24"/>
+  <rect x="510" y="195" width="140" height="120" rx="16" fill="#FDE68A"/>
+  <path d="M180 280 L180 310" stroke="#92400E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M405 250 L405 320" stroke="#92400E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M580 255 L580 315" stroke="#92400E" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="180" cy="320" r="18" fill="#92400E"/>
+  <circle cx="405" cy="320" r="18" fill="#92400E"/>
+  <circle cx="580" cy="315" r="18" fill="#92400E"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#92400E">Butter in Baking, Cooking, and Spreading</text>
+</svg>

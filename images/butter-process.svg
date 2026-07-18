@@ -1,0 +1,15 @@
+<svg width="800" height="520" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" rx="30" fill="#FFF8E8"/>
+  <rect x="80" y="100" width="640" height="320" rx="24" fill="#FFFDF8" stroke="#F1DDA6" stroke-width="3"/>
+  <ellipse cx="225" cy="270" rx="95" ry="70" fill="#FDE68A"/>
+  <ellipse cx="225" cy="270" rx="70" ry="48" fill="#FBBF24"/>
+  <rect x="365" y="205" width="180" height="120" rx="18" fill="#FFF3C4" stroke="#D97706" stroke-width="3"/>
+  <path d="M400 280 C430 240, 470 240, 500 280" stroke="#92400E" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M395 225 C410 190, 460 190, 480 215" stroke="#92400E" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <circle cx="575" cy="270" r="70" fill="#FDE68A"/>
+  <circle cx="575" cy="270" r="48" fill="#F59E0B"/>
+  <path d="M160 170 L240 170" stroke="#D97706" stroke-width="7" stroke-linecap="round"/>
+  <path d="M300 270 L365 270" stroke="#D97706" stroke-width="7" stroke-linecap="round"/>
+  <path d="M545 270 L505 270" stroke="#D97706" stroke-width="7" stroke-linecap="round"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#92400E">Churning Cream Into Butter</text>
+</svg>
